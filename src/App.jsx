@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
+import Feed from './components/Feed';
 import './App.css';
 
-// Temporary components until Member 3 builds them
-const Feed = () => <div><h2>Home</h2></div>;
+// Temporary profile component
 const Profile = () => <div><h2>Profile</h2><p>This is a mock profile page.</p></div>;
 
 function App() {

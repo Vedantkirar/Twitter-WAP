@@ -111,3 +111,84 @@ nav {
   font-size: 15px;
   margin: 3px 0;
 }
+
+/* Feed */
+.feed-header {
+  padding: 15px;
+  border-bottom: 1px solid #2f3336;
+}
+
+.tweet-input-form {
+  padding: 15px;
+  border-bottom: 1px solid #2f3336;
+  display: flex;
+  flex-direction: column;
+}
+
+.tweet-input {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 10px 0;
+  outline: none;
+}
+
+.tweet-submit-btn {
+  background-color: #1d9bf0;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-weight: bold;
+  align-self: flex-end;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Tweet */
+.tweet {
+  padding: 15px;
+  border-bottom: 1px solid #2f3336;
+  display: flex;
+  gap: 15px;
+}
+
+.tweet-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #1d9bf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.tweet-body {
+  flex: 1;
+}
+
+.tweet-header {
+  margin-bottom: 5px;
+}
+
+.tweet-author {
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.tweet-handle {
+  color: #71767b;
+}
+
+.tweet-content {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.tweet-footer {
+  color: #71767b;
+  font-size: 14px;
+}
