@@ -1,4 +1,4 @@
-const Tweet = ({ author, handle, content, likes }) => {
+const Tweet = ({ author, handle, content, image, likes }) => {
  return (
   <div className="tweet">
    <div className="tweet-avatar">{author[0]}</div>
@@ -8,8 +8,12 @@ const Tweet = ({ author, handle, content, likes }) => {
      <span className="tweet-handle">@{handle}</span>
     </div>
     <p className="tweet-content">{content}</p>
+    {image && <img src={image} alt="Tweet attachment" className="tweet-image" />}
     <div className="tweet-footer">
      <span>❤️ {likes}</span>
+     <span>🔄 Retweet</span>
+     <span>💬 Reply</span>
+     <span>📤 Share</span>
     </div>
    </div>
   </div>

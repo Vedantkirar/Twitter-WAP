@@ -14,7 +14,7 @@ const TweetInput = ({ onAddTweet }) => {
  return (
   <form className="tweet-input-form" onSubmit={handleSubmit}>
    <input type="text" placeholder="What's happening?" value={tweetText} onChange={handleChange} className="tweet-input"/>
-   <button type="submit" className="tweet-submit-btn">Post</button>
+   <button type="submit" className="tweet-submit-btn">Tweet</button>
   </form>
  );
 };
